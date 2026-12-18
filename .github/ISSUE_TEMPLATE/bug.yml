@@ -1,0 +1,44 @@
+name: Bug report
+description: A command, the editor extension or Studio did something wrong.
+labels: [bug, needs-triage]
+body:
+  - type: markdown
+    attributes:
+      value: Reports here are public. Do not paste an API spec, a token or a customer name.
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did it happen?
+      options: [CLI, VS Code extension, Studio, Generated CI workflow, Other]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The output of `glotto --version`, or the extension version.
+    validations: { required: true }
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and Node version
+      placeholder: macOS 15.2, Node 22.12
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The commands or steps, in order.
+      render: shell
+    validations: { required: true }
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Paste the full error text. Remove tokens first.
+      render: text
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations: { required: true }

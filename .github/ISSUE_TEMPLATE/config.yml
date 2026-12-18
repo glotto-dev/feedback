@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Confidential report
+    url: mailto:hello@glotto.dev
+    about: Use email when the report needs an API spec, a token or a customer name.
+  - name: Security problem
+    url: mailto:security@glotto.dev
+    about: Report a vulnerability privately. Do not open a public issue.
+  - name: Documentation
+    url: https://glotto.dev/docs/
+    about: Guides, the CLI reference and the diagnostics reference.

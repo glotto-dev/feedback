@@ -1,0 +1,15 @@
+name: Docs report
+description: The documentation is wrong or missing.
+labels: [docs, needs-triage]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page address
+      placeholder: https://glotto.dev/docs/getting-started/
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing
+    validations: { required: true }
